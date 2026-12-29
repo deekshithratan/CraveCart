@@ -2,7 +2,7 @@
 
 A beginner-friendly food ordering project built with **React + Vite**, **Node.js**, and **Express.js**.
 
-> No MongoDB is used. The backend stores data in local JSON files (`backend/data`). Express REST APIs still perform Create, Read, Update and Delete operations. This is file-based persistence, not a database, and is suitable for learning/local demos.
+> No MongoDB is used. The backend stores data in local JSON files (`backend/data`). Express REST APIs perform Create, Read, Update and Delete operations. This is file-based persistence, not a database, and is suitable for learning/local demos.
 
 ## Features
 - Browse and search food items; filter by category
@@ -35,9 +35,9 @@ Open the Vite URL shown in the terminal (usually http://localhost:5173).
 ```text
 CraveCart_MERN/
 ├── backend/
-│   ├── data/                 # JSON files act as local file storage
+│   ├── data/
 │   │   ├── menu.json
-│   │   └── orders.json
+│   │   └── orders.json  # Local private data; excluded from Git
 │   ├── routes/
 │   │   ├── menuRoutes.js
 │   │   └── orderRoutes.js
@@ -56,6 +56,7 @@ CraveCart_MERN/
 ```
 
 ## API endpoints
+
 | Method | Endpoint | Purpose |
 |---|---|---|
 | GET | `/api/menu` | Read all food items |
